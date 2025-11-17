@@ -1,5 +1,5 @@
 #include <stdio.h>
-findMax(int *arr , int n ){
+int findMax(int *arr , int n ){
     int max = *arr ;
     int *ptr = arr ;
     int i ;
@@ -25,4 +25,5 @@ int main() {
     printf("max = %d\n", maxValue);
     return 0;
 }
+
 
